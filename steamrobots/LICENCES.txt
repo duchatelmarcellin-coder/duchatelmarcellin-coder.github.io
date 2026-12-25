@@ -5,4 +5,6 @@ Ce jeu utilise :
 - PeerJS 1.5.4, licence MIT, (c) 2015 Michelle Bu and Eric Zhang - https://github.com/peers/peerjs
 - Police Rye, SIL Open Font License 1.1, (c) 2011 Nicole Fally
 - Polices Alegreya et Alegreya SC, SIL Open Font License 1.1, (c) 2011 The Alegreya Project Authors - Juan Pablo del Peral, Huerta Tipografica
+- Police Zilla Slab, SIL Open Font License 1.1, (c) 2017 The Mozilla Foundation
+- Police Figtree, SIL Open Font License 1.1, (c) 2022 The Figtree Project Authors
 - Modèles 3D créés avec Meshy, sons créés avec ElevenLabs.
